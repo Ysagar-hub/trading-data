@@ -1,5 +1,7 @@
 ﻿data/
 extracted/
+charts/
+ticker_summary.csv
 *.parquet
 *.csv
 __pycache__/
